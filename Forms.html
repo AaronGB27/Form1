@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/fluency/48/form.png">
+    <link rel="stylesheet" href="styles.css">
+    <title>Form</title>
+</head>
+<body>
+    <main>
+        <h1>Get information</h1>
+        <h2>Fill the form to get the information about the academy</h2>
+        <form action="" method="get">
+            <label for="name" class="input_label">Full name: </label><input type="text" id="name" class="input"  placeholder="Name..." ><br>
+
+            <label for="phonenum" class="input_label">Phone number: </label><input type="number" id="phonenum" class="input" name="phone_number" value="1"  placeholder="+19876544321"><br>
+
+            <label for="birthdate" class="input_label">Birthdate:</label><input type="date" id="birthdate" class="input" name="birthname" value="2/6/7" ><br>
+            
+            <p>What course would you like to take?</p>    
+                <input type="radio" id="web_dev" name="course_chose" value="Web">
+                <label for="html">Web Developing</label><br>
+                <input type="radio" id="mobile_app" name="course_chose" value="Mobile">
+                <label for="css">Mobile app development</label><br>
+                <input type="radio" id="back_dev" name="course_chose" value="Backend">
+                <label for="javascript">Backend development</label>
+                <input type="radio" id="python" name="course_chose" value="Python">
+                <label for="python">Python</label><br>       
+
+            <p>Do you have experience in coding?</p>
+                <input type="radio" id="yes" name="experience" value="yes">
+                <label for="yes">Yes,I have experience</label><br>
+                <input type="radio" id="no_to_much" name="experience" value="no_to_much">
+                <label for="no_to_much">Yes,but just the basics</label><br>
+                <input type="radio" id="not" name="experience" value="not">
+                <label for="not">Not,I've never practice coding</label> <br>   
+
+
+                <label for="shift">Choose a shift that are you available</label>
+                <select id="shift" name="shift">
+                    <option value="Morning">Morning(8-10am)</option>
+                    <option value="Afternoon">Afternoon(3-5pm)</option>
+                    <option value="Evening">Evening(7-9pm)</option>
+                </select><br>
+                
+                <textarea name="suggestions" rows="10" cols="30">Enter a comment if you want</textarea>
+                <br><br>
+                <input type="submit">
+        </form>
+    </main>
+</body>
+</html>
